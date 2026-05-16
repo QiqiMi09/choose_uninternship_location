@@ -5,7 +5,7 @@ H5 小测：10 道题，结果以 **总部% · 地办%** 呈现（相加 = 100%�
 ## 本地运行
 
 ```bash
-cd /Users/qiqi/projects/un-intern-quiz
+cd /Users/qiqi/projects/choose_uninternship_location
 npm install
 npm run dev
 ```

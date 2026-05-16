@@ -88,4 +88,4 @@ export function getInterpretation(hqPercent) {
   }
 }
 
-export const RESULT_STORAGE_KEY = 'un-intern-quiz-result'
+export const RESULT_STORAGE_KEY = 'choose-uninternship-location-result'

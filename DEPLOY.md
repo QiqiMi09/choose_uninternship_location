@@ -41,10 +41,10 @@ npm run preview
 
 1. 把项目推到 **GitHub**（私有仓库也可以）。
 2. 打开 [vercel.com](https://vercel.com)，用 GitHub 登录。
-3. **Add New Project** → 选中 `un-intern-quiz` 仓库。
+3. **Add New Project** → 选中 `choose_uninternship_location` 仓库。
 4. 保持默认：Build Command = `npm run build`，Output = `dist`。
 5. 点 **Deploy**，等 1～2 分钟。
-6. 得到链接，形如：`https://un-intern-quiz.vercel.app`
+6. 得到链接，形如：`https://choose-uninternship-location.vercel.app`
 
 项目里已包含 `vercel.json`，刷新子页面（如 `/compare`）不会 404。
 
